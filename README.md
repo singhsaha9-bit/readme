@@ -9,7 +9,7 @@
 
 - 👀 I’m interested in **Coding**
 
-- 🌱 I’m currently learning **frontend dev**
+- 🌱 I’m currently learning **Frontend Web**
 
 - 💬 Ask me about **web design**
 
